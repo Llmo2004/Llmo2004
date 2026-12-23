@@ -78,12 +78,12 @@
       <img src="zara-anim.svg" width="190" alt="Zar'a plant" />
     </td>
     <td align="center" width="66%">
-      <h3><a href="YOUR_GITHUB_LINK">Zar'a ↗</a></h3>
+      <h3><a href="https://github.com/Llmo2004/Zar-a-Plant-Care-AI.git">Zar'a ↗</a></h3>
       <b>Houseplant Identifier & Care Guide</b><br/>
       An AI-powered application that identifies houseplant species from uploaded images using a fine-tuned MobileNetV2 model and provides personalized care instructions, including watering, lighting, soil, and temperature requirements.<br/><br/>
       <img src="pills-zara.svg" width="362" alt="Python, PyTorch, MobileNetV2, Gradio, Jupyter" /><br/><br/>
       <a href="YOUR_DEMO_LINK"><img src="btn-demo-zara.svg" width="200" alt="Live Demo" /></a>
-      <a href="YOUR_GITHUB_LINK"><img src="btn-source-zara.svg" width="178" alt="Source Code" /></a>
+      <a href="[YOUR_GITHUB_LINK](https://github.com/Llmo2004/Zar-a-Plant-Care-AI.git)"><img src="btn-source-watad.svg" width="178" alt="Source Code" /></a>
     </td>
   </tr>
 </table>
