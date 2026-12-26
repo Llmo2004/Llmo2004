@@ -82,7 +82,7 @@
       <b>Houseplant Identifier & Care Guide</b><br/>
       An AI-powered application that identifies houseplant species from uploaded images using a fine-tuned MobileNetV2 model and provides personalized care instructions, including watering, lighting, soil, and temperature requirements.<br/><br/>
       <img src="pills-zara.svg" width="362" alt="Python, PyTorch, MobileNetV2, Gradio, Jupyter" /><br/><br/>
-      <a href="demo/Zar_a.mp4"><img src="demo-button.svg" width="200" alt="Live Demo" /></a>
+      <a href="demo/Zar_a.mp4"><img src="demo-button.svg" width="178" alt="Live Demo" /></a>
       <a href="(https://github.com/Llmo2004/Zar-a-Plant-Care-AI.git)"><img src="btn-source-watad.svg" width="178" alt="Source Code" /></a>
     </td>
   </tr>
