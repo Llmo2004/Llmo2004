@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="lama_banner.png" width="900" alt="Lama banner" />
+  <img src="assets\lama_banner.png" width="900" alt="Lama banner" />
 </p>
 
 
 
 <p align="center">
-  <img src="typing.svg" width="600" alt="Hi, I’m Lama Alhunayhin — Software Engineer, Fresh Graduate, Open to Work" />
+  <img src="assets\typing.svg" width="600" alt="Hi, I’m Lama Alhunayhin — Software Engineer, Fresh Graduate, Open to Work" />
 </p>
 
 <p align="center">
-  <img src="player-card.svg" width="480" alt="Player card" />
+  <img src="assets\player-card.svg" width="480" alt="Player card" />
 </p>
 
 ---
@@ -38,7 +38,7 @@
 <h2 align="center">🧩 Tech Stack</h2>
 
 <p align="center">
-  <img src="tech-stack.svg" width="600" alt="Tech stack" />
+  <img src="assets\tech-stack.svg" width="600" alt="Tech stack" />
 </p>
 
 ---
@@ -49,41 +49,41 @@
 <table>
   <tr>
     <td align="center" width="34%">
-      <img src="brain-anim.svg" width="190" alt="Watad brain" />
+      <img src="assets\brain-anim.svg" width="190" alt="Watad brain" />
     </td>
     <td align="center" width="66%">
       <h3><a href="https://github.com/Llmo2004/Watad">Watad ↗</a></h3>
       <b>AI-Powered Revision System</b><br/>
       An intelligent educational platform designed to help students improve their learning and revision experience through AI-powered solutions.<br/><br/>
-      <img src="pills-watad.svg" width="362" alt="Flutter, Dart, Firebase, n8n, Gemini" /><br/><br/>
-      <a href="https://www.figma.com/board/YAtCRecVc05eqA6NCELDR9/WATAD?node-id=0-1&amp;p=f&amp;t=rh8UKVcD7V1MmTs8-0"><img src="btn-figma.svg" width="200" alt="Figma Design" /></a>
-      <a href="https://github.com/Llmo2004/Watad"><img src="btn-source-watad.svg" width="178" alt="Source Code" /></a>
+      <img src="assets\pills-watad.svg" width="362" alt="Flutter, Dart, Firebase, n8n, Gemini" /><br/><br/>
+      <a href="https://www.figma.com/board/YAtCRecVc05eqA6NCELDR9/WATAD?node-id=0-1&amp;p=f&amp;t=rh8UKVcD7V1MmTs8-0"><img src="assets\btn-figma.svg" width="200" alt="Figma Design" /></a>
+      <a href="https://github.com/Llmo2004/Watad"><img src="assets\btn-source-watad.svg" width="178" alt="Source Code" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="34%">
-      <img src="owl-anim.svg" width="190" alt="Haseela owl" />
+      <img src="assets\owl-anim.svg" width="190" alt="Haseela owl" />
     </td>
     <td align="center" width="66%">
       <h3><a href="https://github.com/Llmo2004/Haseela.App">Haseela ↗</a></h3>
       <b>Gamified Financial Literacy App</b><br/>
       A gamified mobile application designed to teach children aged 8–14 financial literacy through interactive activities and engaging learning experiences.<br/><br/>
-      <img src="pills-haseela.svg" width="299" alt="Flutter, Dart, Firebase, Figma" /><br/><br/>
-      <a href="https://drive.google.com/drive/folders/141UCAA97jVohdM2GftaWscn8FqBcn-NV"><img src="btn-drive.svg" width="236" alt="Poster and Screens" /></a>
-      <a href="https://github.com/Llmo2004/Haseela.App"><img src="btn-source-haseela.svg" width="178" alt="Source Code" /></a>
+      <img src="assets\pills-haseela.svg" width="299" alt="Flutter, Dart, Firebase, Figma" /><br/><br/>
+      <a href="https://drive.google.com/drive/folders/141UCAA97jVohdM2GftaWscn8FqBcn-NV"><img src="assets\btn-drive.svg" width="236" alt="Poster and Screens" /></a>
+      <a href="https://github.com/Llmo2004/Haseela.App"><img src="assets\btn-source-haseela.svg" width="178" alt="Source Code" /></a>
     </td>
   </tr>
     <tr>
     <td align="center" width="34%">
-      <img src="zara-anim.svg" width="190" alt="Zar'a plant" />
+      <img src="assets\zara-anim.svg" width="190" alt="Zar'a plant" />
     </td>
     <td align="center" width="66%">
       <h3><a href="https://github.com/Llmo2004/Zar-a-Plant-Care-AI.git">Zar'a ↗</a></h3>
       <b>Houseplant Identifier & Care Guide</b><br/>
       An AI-powered application that identifies houseplant species from uploaded images using a fine-tuned MobileNetV2 model and provides personalized care instructions, including watering, lighting, soil, and temperature requirements.<br/><br/>
-      <img src="pills-zara.svg" width="362" alt="Python, PyTorch, MobileNetV2, Gradio, Jupyter" /><br/><br/>
-      <a href="https://github.com/Llmo2004/Zar-a-Plant-Care-AI/blob/main/demo/Zar_a.mp4"><img src="demo-button.svg" width="170" alt="Live Demo" /></a>
-      <a href="https://github.com/Llmo2004/Zar-a-Plant-Care-AI.git"><img src="btn-source-watad.svg" width="178" alt="Source Code" /></a>
+      <img src="assets\pills-zara.svg" width="362" alt="Python, PyTorch, MobileNetV2, Gradio, Jupyter" /><br/><br/>
+      <a href="https://github.com/Llmo2004/Zar-a-Plant-Care-AI/blob/main/demo/Zar_a.mp4"><img src="assets\demo-button.svg" width="170" alt="Live Demo" /></a>
+      <a href="https://github.com/Llmo2004/Zar-a-Plant-Care-AI.git"><img src="assets\btn-source-watad.svg" width="178" alt="Source Code" /></a>
     </td>
   </tr>
 </table>
